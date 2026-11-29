@@ -1284,11 +1284,11 @@ __metadata:
   linkType: hard
 
 "@types/node@npm:*":
-  version: 26.6.7
-  resolution: "@types/node@npm:26.6.7"
+  version: 26.6.10
+  resolution: "@types/node@npm:26.6.10"
   dependencies:
     undici-types: "npm:~8.9.0"
-  checksum: 10c0/54ffee68394be0df0f92405b6df75a2f75041bbbd5386fb88292c5e9947800c109baafbc73cbc75957d8238a9487245e4ed57fd91c3e19bda675f3039a403b4b
+  checksum: 10c0/d249c40c72ee1e61aeb9633263e5ebf428359206926a2ca12435cf7112e09a49aa5ef7a787e413fdf66b9ad8f41fb474eeb4e18e31e9b49a64033393e888ce56
   languageName: node
   linkType: hard
 
@@ -1920,7 +1920,7 @@ __metadata:
     eslint-plugin-import: "npm:^2.32.0"
     jest: "npm:^26.6.3"
     jest-junit: "npm:^17"
-    projen: "npm:^0.105.10"
+    projen: "npm:^0.105.11"
     semver: "npm:^7.8.6"
     ts-jest: "npm:^26.5.6"
     ts-node: "npm:^9"
@@ -6176,9 +6176,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"projen@npm:^0.105.10":
-  version: 0.105.10
-  resolution: "projen@npm:0.105.10"
+"projen@npm:^0.105.11":
+  version: 0.105.11
+  resolution: "projen@npm:0.105.11"
   dependencies:
     "@iarna/toml": "npm:^2.2.5"
     case: "npm:^1.6.3"
@@ -6200,7 +6200,7 @@ __metadata:
     constructs: ^10.5.0
   bin:
     projen: bin/projen
-  checksum: 10c0/284c5a18f6377468930d669968af92e3d0ee753e377799ba85af7ceb7e51ed55c8c38cac18a9b1d3dc21ca665ba9303df9cb884c36a3ee358003ccf967212db6
+  checksum: 10c0/d4e141b618d7b800e155f5f5b9045e2079e81fbaaafa5a25578561f83ac0ebbd126784b01dad408673e51cd1cddaed2946dfc95f3bafb7c9641cb5ab86725229
   languageName: node
   linkType: hard
 
