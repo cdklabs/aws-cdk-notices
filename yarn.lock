@@ -1284,11 +1284,11 @@ __metadata:
   linkType: hard
 
 "@types/node@npm:*":
-  version: 26.6.11
-  resolution: "@types/node@npm:26.6.11"
+  version: 26.6.12
+  resolution: "@types/node@npm:26.6.12"
   dependencies:
     undici-types: "npm:~8.9.0"
-  checksum: 10c0/9771f1140557ee98f65de05fdc50a4da8d0e602bbbedf206b41f679f95fb52c9a39d854ad813dc3e4f1fb9a4c22f1b4d324607eb299670c515d3ab093701e815
+  checksum: 10c0/b14bf7f9c70115e5fb5d908e59546ec1573a3f04b3df49d49f35e1f439871361e52f585c7e4cb1c4d49e4246aa06f6909bce2570b63803eee13ccfa555786d31
   languageName: node
   linkType: hard
 
@@ -1920,7 +1920,7 @@ __metadata:
     eslint-plugin-import: "npm:^2.32.0"
     jest: "npm:^26.6.3"
     jest-junit: "npm:^17"
-    projen: "npm:^0.105.27"
+    projen: "npm:^0.105.31"
     semver: "npm:^7.8.6"
     ts-jest: "npm:^26.5.6"
     ts-node: "npm:^9"
@@ -1929,11 +1929,11 @@ __metadata:
   linkType: soft
 
 "aws-cdk@npm:^2":
-  version: 2.1149.0
-  resolution: "aws-cdk@npm:2.1149.0"
+  version: 2.1150.0
+  resolution: "aws-cdk@npm:2.1150.0"
   bin:
     cdk: bin/cdk
-  checksum: 10c0/fefe7f67e8ab71123d86f8d46425a442eb95de3469a07db45d12be2d860184a31815961ebccf9b14592b83cf0cef82a7c99ebf42b63b5e7140a569d24c675028
+  checksum: 10c0/c6d723c5ee385d7dcde0b4f882de31111b36eaabe9785232b1aa9b276b4b3c6945eb6b79775ea09f0f57a42622e43dad37e4ff41f01aaac91fdb33110a20b53a
   languageName: node
   linkType: hard
 
@@ -6169,9 +6169,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"projen@npm:^0.105.27":
-  version: 0.105.27
-  resolution: "projen@npm:0.105.27"
+"projen@npm:^0.105.31":
+  version: 0.105.31
+  resolution: "projen@npm:0.105.31"
   dependencies:
     "@iarna/toml": "npm:^2.2.5"
     case: "npm:^1.6.3"
@@ -6193,7 +6193,7 @@ __metadata:
     constructs: ^10.5.0
   bin:
     projen: bin/projen
-  checksum: 10c0/32e7a71b6b9dd4ae393784f196bc56235ff71929a02153553a8bc7d0871f223d873b640224677db8a0696a0f4ed81c38aa6250281e751390048c4cbd5674d378
+  checksum: 10c0/eea1849b4b51ff2628dda34ea0f20ae8ef94c1c149a83cfe30d91a6031d38b22a862bf535fa235ef23e8e1250ef57a2a563d630d9d3b33cf1b643155f310f20d
   languageName: node
   linkType: hard
 
