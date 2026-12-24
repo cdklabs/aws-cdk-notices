@@ -1923,7 +1923,7 @@ __metadata:
     eslint-plugin-import: "npm:^2.32.0"
     jest: "npm:^26.6.3"
     jest-junit: "npm:^17"
-    projen: "npm:^0.105.35"
+    projen: "npm:^0.105.42"
     semver: "npm:^7.8.6"
     ts-jest: "npm:^26.5.6"
     ts-node: "npm:^9"
@@ -1932,11 +1932,11 @@ __metadata:
   linkType: soft
 
 "aws-cdk@npm:^2":
-  version: 2.1150.0
-  resolution: "aws-cdk@npm:2.1150.0"
+  version: 2.1151.0
+  resolution: "aws-cdk@npm:2.1151.0"
   bin:
     cdk: bin/cdk
-  checksum: 10c0/c6d723c5ee385d7dcde0b4f882de31111b36eaabe9785232b1aa9b276b4b3c6945eb6b79775ea09f0f57a42622e43dad37e4ff41f01aaac91fdb33110a20b53a
+  checksum: 10c0/7f0ddb8b889205390828f8ff213c79f88db9c87489d4921d282c4c04ebacef8a7be25a5fd25a40d98adb979ab96a8f775e4c46a4b4a45e7d1dd02efe5d635f81
   languageName: node
   linkType: hard
 
@@ -3403,6 +3403,13 @@ __metadata:
   version: 3.1.3
   resolution: "fast-json-patch@npm:3.1.3"
   checksum: 10c0/a9f339593c1e2e2adb85d822b50aa021a25482addf945ade488ce1e3807f39470b1ef322226870d3973be1e2f5b1aee68d15b37218404eb89ac76e2c5c10be2f
+  languageName: node
+  linkType: hard
+
+"fast-json-patch@npm:^3.2.0":
+  version: 3.2.0
+  resolution: "fast-json-patch@npm:3.2.0"
+  checksum: 10c0/8e2273e13baa9e502d675542bf399e802216875f053dfac4839252f019361beb46bb3e03cc8ce5858a5c60fbe0a12f0360757d105f3e5865a5d41af47fb8e69b
   languageName: node
   linkType: hard
 
@@ -6182,9 +6189,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"projen@npm:^0.105.35":
-  version: 0.105.35
-  resolution: "projen@npm:0.105.35"
+"projen@npm:^0.105.42":
+  version: 0.105.42
+  resolution: "projen@npm:0.105.42"
   dependencies:
     "@iarna/toml": "npm:^2.2.5"
     case: "npm:^1.6.3"
@@ -6194,7 +6201,7 @@ __metadata:
     conventional-changelog-config-spec: "npm:^2.1.0"
     dax: "npm:^0.50.2"
     fast-glob: "npm:^3.3.3"
-    fast-json-patch: "npm:^3.1.3"
+    fast-json-patch: "npm:^3.2.0"
     ini: "npm:^2.0.0"
     parse-conflict-json: "npm:^4.0.0"
     properties-file: "npm:^5.0.8"
@@ -6206,7 +6213,7 @@ __metadata:
     constructs: ^10.5.0
   bin:
     projen: bin/projen
-  checksum: 10c0/2e137830a0cafe74c221d9ca862f6e0a81f805ef755d8d2e2cb25ef4ac6c659c750b498b421acd1fa9bbe10f03850795efe3b42303e2347ccb7eafaf7a2f9757
+  checksum: 10c0/a05807dd4b6bf9c51df2ead4509cfb769be50e269520187814d7fb978e495c1eb60526ed843585dbda61da30a2d95e5adbae15a188dab2e533a4324ae6d419d3
   languageName: node
   linkType: hard
 
