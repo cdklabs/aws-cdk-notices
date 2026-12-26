@@ -1923,7 +1923,7 @@ __metadata:
     eslint-plugin-import: "npm:^2.32.0"
     jest: "npm:^26.6.3"
     jest-junit: "npm:^17"
-    projen: "npm:^0.105.43"
+    projen: "npm:^0.105.44"
     semver: "npm:^7.8.6"
     ts-jest: "npm:^26.5.6"
     ts-node: "npm:^9"
@@ -1932,11 +1932,11 @@ __metadata:
   linkType: soft
 
 "aws-cdk@npm:^2":
-  version: 2.1151.0
-  resolution: "aws-cdk@npm:2.1151.0"
+  version: 2.1152.0
+  resolution: "aws-cdk@npm:2.1152.0"
   bin:
     cdk: bin/cdk
-  checksum: 10c0/7f0ddb8b889205390828f8ff213c79f88db9c87489d4921d282c4c04ebacef8a7be25a5fd25a40d98adb979ab96a8f775e4c46a4b4a45e7d1dd02efe5d635f81
+  checksum: 10c0/862d7faa273b39025e7d14f3c349a5a8b057fe4e824a6b828a080bb6097e81340cf94ae331523e367860b37a5a38868a55816d6dbf12767ce3835b64e536f519
   languageName: node
   linkType: hard
 
@@ -6182,9 +6182,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"projen@npm:^0.105.43":
-  version: 0.105.43
-  resolution: "projen@npm:0.105.43"
+"projen@npm:^0.105.44":
+  version: 0.105.44
+  resolution: "projen@npm:0.105.44"
   dependencies:
     "@iarna/toml": "npm:^2.2.5"
     case: "npm:^1.6.3"
@@ -6206,7 +6206,7 @@ __metadata:
     constructs: ^10.5.0
   bin:
     projen: bin/projen
-  checksum: 10c0/ce77337c53e0a486066ee8b9ec0bab3ffd5bb78f317af1032bbfad65271af3bb9ee3e76cd1c89fec912cf9f75ad6cec776cd9231bc48a71001ae482a3a0a865f
+  checksum: 10c0/37fd0cd03496a3806117cc90df6ae431c01f7c0b7bbaa81d04219e218a2c363ac90f086c93206473a20dda639e682b1d0fe56c28a44e28f4b358267761ee8567
   languageName: node
   linkType: hard
 
